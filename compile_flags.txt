@@ -1,0 +1,3 @@
+-xc++
+-std=c++17
+-Iraylib/raylib-5.5_win64_msvc16/include

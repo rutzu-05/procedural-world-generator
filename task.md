@@ -1,0 +1,5 @@
+- [x] Modificar evaluateNoise para implementar Ruido Rígido Multi-fractal en Terrain.cpp
+- [x] Implementar la simulación local de Erosión Hidráulica determinista en generateChunkMesh en Terrain.cpp
+- [x] Ajustar getNormal y getColor en Terrain.cpp para leer de la rejilla de alturas local erosionada
+- [x] Agregar renderWater en main.cpp para desactivar el agua y los efectos de nado/neblina
+- [x] Compilar y verificar el fotorrealismo del relieve erosionado

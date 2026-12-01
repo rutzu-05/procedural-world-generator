@@ -1,0 +1,24 @@
+# Compiled binaries & build artifacts
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+*.a
+*.so
+*.out
+build/
+out/
+
+# Local third-party SDK binaries (Raylib Win64 MSVC)
+raylib/
+
+# IDE & LSP caches
+.cache/
+.vs/
+.vscode/ipch/
+*.user
+*.suo
